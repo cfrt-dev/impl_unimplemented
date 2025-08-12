@@ -2,6 +2,9 @@
 name = "impl_unimplemented"
 version = "0.1.0"
 edition = "2024"
+authors = ["Maksim Nikitin <cfrt.dev@gmail.com>"]
+description = "Auto implement trait to struct with unimplemented macro inside each function"
+license = "MIT"
 
 [lib]
 proc-macro = true
